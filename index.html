@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TurnLite — Originality Check</title>
+<meta name="theme-color" content="#4f46e5">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="brand-dot"></span>TurnLite <span class="brand-sub">originality check</span></div>
+  <nav class="tabs" id="nav"></nav>
+  <button class="btn btn-ghost hidden" id="install-btn" style="padding:6px 14px;font-size:13px">Install</button>
+</header>
+<main id="view"></main>
+<div id="drawer" class="drawer hidden"><div class="drawer-inner" id="drawer-inner"></div></div>
+<div id="toast" class="toast hidden"></div>
+<script src="vendor/pdf.min.js"></script>
+<script src="vendor/mammoth.browser.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
