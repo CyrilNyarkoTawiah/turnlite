@@ -456,7 +456,7 @@ async function loadCorpus() {
       docs.map(c => `<tr>
         <td>${esc(c.name)}</td><td>${fmtDate(c.added_at)}</td><td>${c.tokens.length.toLocaleString()}</td>
         <td><button class="btn-danger" data-del="${c.id}">Remove</button></td></tr>`).join("")
-    : `<tr><td class="empty">No papers yet — add some to build your archive.</td></tr>`;
+    : `<tr><td class="empty">No papers yet, add some to build your archive.</td></tr>`;
   t.querySelectorAll("[data-del]").forEach(b => b.addEventListener("click", async () => {
     await db.deleteCorpus(+b.dataset.del); loadCorpus(); toast("Removed.");
   }));
